@@ -1,0 +1,17 @@
+nav {
+  display: flex;
+  flex-direction: row;
+}
+ul {
+  display: flex;
+  flex-direction: row;
+  list-style: none;
+  justify-content: space-evenly;
+}
+li {
+  padding: 5px;
+  cursor: pointer;
+}
+.subtitle {
+  background-color: blueviolet;
+}
